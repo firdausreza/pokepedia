@@ -1,0 +1,29 @@
+{
+  "name": "pokepedia",
+  "version": "1.0.0",
+  "description": "A Pokemon encyclopedia app built with multiple frameworks",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github-personal:firdausreza/pokepedia.git"
+  },
+  "keywords": [
+    "pokemon",
+    "vue",
+    "react",
+    "nuxt",
+    "typescript"
+  ],
+  "author": "firdausreza",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/firdausreza/pokepedia/issues"
+  },
+  "homepage": "https://github.com/firdausreza/pokepedia#readme",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

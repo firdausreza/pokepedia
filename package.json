@@ -4,7 +4,10 @@
   "description": "A Pokemon encyclopedia app built with multiple frameworks",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit"
   },
   "repository": {
     "type": "git",
@@ -24,6 +27,27 @@
   },
   "homepage": "https://github.com/firdausreza/pokepedia#readme",
   "devDependencies": {
-    "typescript": "^5.0.0"
-  }
+    "@tailwindcss/forms": "^0.5.10",
+    "@tailwindcss/typography": "^0.5.19",
+    "@types/node": "^24.9.2",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "tailwindcss": "^4.1.16",
+    "typescript": "^5.0.0",
+    "typescript-eslint": "^8.46.2",
+    "vite": "^7.1.12",
+    "vue-tsc": "^3.1.2"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.16",
+    "@vueuse/core": "^14.0.0",
+    "clsx": "^2.1.1",
+    "pinia": "^3.0.3",
+    "shadcn-vue": "^2.3.2",
+    "tailwind-variants": "^3.1.1",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.3",
+    "vue-toastification": "2.0.0-rc.5"
+  },
+  "packageManager": "pnpm@10.20.0+sha512.cf9998222162dd85864d0a8102e7892e7ba4ceadebbf5a31f9c2fce48dfce317a9c53b9f6464d1ef9042cba2e02ae02a9f7c143a2b438cd93c91840f0192b9dd"
 }

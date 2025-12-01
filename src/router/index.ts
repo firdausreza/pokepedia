@@ -1,21 +1,26 @@
-import { createRouter, createWebHistory } from 'vue-router'
-import HomeView from '@/views/HomeView.vue'
+import { createRouter, createWebHistory } from "vue-router";
+import HomeView from "@/views/HomeView.vue";
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
-  routes: [
-    {
-      path: '/',
-      name: 'home',
-      component: HomeView,
-    },
-    {
-      path: '/pokemon/:id',
-      name: 'pokemon-detail',
-      component: () => import('@/views/PokemonDetailView.vue'),
-      props: true,
-    },
-  ],
-})
+	history: createWebHistory(import.meta.env.BASE_URL || "/"),
+	routes: [
+		{
+			path: "/",
+			name: "home",
+			component: HomeView,
+		},
+		{
+			path: "/pokemon/:id",
+			name: "pokemon-detail",
+			component: () => import("@/views/PokemonDetailView.vue"),
+			props: true,
+		},
+		{
+			path: "/auth",
+			name: "auth",
+			component: () => import("@/views/AuthView.vue"),
+		},
+	],
+});
 
-export default router
+export default router;
